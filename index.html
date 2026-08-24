@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#FFB84D">
+  <meta name="description" content="お子さんの毎日の栄養バランスを1分でチェック">
+  <title>今日のごはんバランス｜こどもの栄養チェッカー</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="ごはんバランス">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>🍽️ 今日のごはんバランス</h1>
+      <p class="date" id="today-date"></p>
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">今日食べたものをタップ</h2>
+      <div id="food-categories" class="food-categories"></div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">📊 今日の栄養バランス</h2>
+      <div id="nutrition-bars" class="nutrition-bars"></div>
+      <div class="score-box">
+        <span class="score-label">今日の総合スコア</span>
+        <span class="score-value" id="score-value">0</span>
+        <span class="score-max">/ 100</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">💡 明日のおすすめ</h2>
+      <div id="suggestion" class="suggestion">まずは今日食べたものを選んでみましょう！</div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">📅 今週の記録</h2>
+      <div id="weekly-record" class="weekly-record"></div>
+    </section>
+
+    <section class="section reset-section">
+      <button class="reset-btn" id="reset-btn">今日の記録をリセット</button>
+      <p class="share-info">📱 このアプリはLINEで友だちにも送れます</p>
+    </section>
+
+    <footer class="footer">
+      <p>データはこの端末にのみ保存されます</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
