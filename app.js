@@ -28,7 +28,7 @@ const updateTodayRecord = (record) => {
 };
 
 async function init() {
-  const res = await fetch('data/foods.json');
+  const res = await fetch('data/foods.json?v=' + Date.now());
   foodsData = await res.json();
   todayRecord = getTodayRecord();
 
